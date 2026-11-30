@@ -1,0 +1,380 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+}
+
+.header {
+  width: 100%;
+  min-height: 789px;
+  background-image: url("Images/hero-background.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  position: relative;
+  padding: 30px 160px;
+  /* overflow-x: hidden; */
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  width: 40px;
+  height: 57px;
+  cursor: pointer;
+}
+
+.nav ul {
+  display: flex;
+  gap: 20px;
+}
+
+.nav li {
+  list-style: none;
+}
+
+.nav a {
+  text-decoration: none;
+  color: white;
+}
+
+.nav li:first-child a {
+  color: yellow;
+}
+
+.hamburger {
+  width: 40px;
+  height: 40px;
+  display: none;
+}
+
+.hero-content {
+  /* margin-top: 154px; */
+  color: white;
+  position: relative;
+  /* border: 1px solid black; */
+  display: flex;
+  flex-direction: column;
+  margin: 154px 0 0 0;
+}
+
+.hero-p1 {
+  font-weight: 700;
+  font-size: 72px;
+}
+
+.hero-span {
+  position: absolute;
+  top: 60px;
+  left: 532px;
+  font-family: "Marck Script", cursive;
+  color: #ffc700;
+  font-weight: 400;
+  font-size: 38px;
+  white-space: nowrap;
+}
+
+.hero-p2 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 900;
+  font-size: 103.5px;
+  color: transparent;
+  -webkit-text-stroke: 2px #ffffff;
+  white-space: nowrap;
+  margin-top: -30px;
+}
+
+.btn {
+  background-image: linear-gradient(to right, #0499dd, #17c1bc);
+  width: 100%;
+  max-width: 230px;
+  color: white;
+  border: 1px solid transparent;
+  border-radius: 60px;
+  padding: 15px;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.sm-icon {
+  width: 32px;
+  height: 110px;
+  margin-left: auto;
+}
+
+.slide-hero {
+  display: flex;
+  gap: 20px;
+  justify-content: flex-end;
+  position: absolute;
+  right: 0;
+  bottom: -113px;
+}
+
+.slide-hero-img1 {
+  max-width: 360px;
+  width: 100%;
+}
+
+.slide-hero-div1 {
+  position: relative;
+}
+
+.play-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 66px;
+  height: 66px;
+}
+
+.slide-hero-img2 {
+  max-width: 235px;
+  width: 100%;
+}
+
+.section1 {
+  margin-top: 250px;
+  margin-bottom: 150px;
+  padding-left: 160px;
+}
+.sec1-header {
+  display: flex;
+  justify-content: space-between;
+  padding-right: 160px;
+  margin-bottom: 90px;
+}
+.sec1-header-p1 {
+  color: #0499dd;
+  font-weight: 700;
+  font-size: 24px;
+}
+.sec1-header-p2 {
+  font-weight: 500;
+  font-size: 12px;
+  text-decoration: underline;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  overflow: hidden;
+}
+.card {
+  width: 360px;
+  min-height: 497px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 0 16px;
+  border-radius: 10px;
+  background-size: cover;
+  background-position: center;
+}
+.card1 {
+  background-image: url(Images/bridge.png);
+}
+.card2 {
+  background-image: linear-gradient(white, black);
+}
+.card3 {
+  background-image: url(Images/waterfall.png);
+}
+.card4 {
+  background-image: url(Images/church.png);
+}
+.card-p1 {
+  color: white;
+  font-weight: 500;
+  font-size: 12px;
+}
+.card-title {
+  color: #ffc700;
+  font-weight: 700;
+  font-size: 14px;
+}
+.time-price {
+  display: flex;
+  gap: 13px;
+  align-items: center;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+.duration-div,
+.price-div {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.time-price span {
+  color: white;
+  font-weight: 500;
+  font-size: 12px;
+}
+
+.card-mainp {
+  color: white;
+  font-weight: 500;
+  font-size: 12px;
+}
+
+.card-btn {
+  margin-top: 20px;
+  margin-bottom: 42px;
+  max-width: 160px;
+  padding: 12px;
+}
+
+.progress-bar {
+  display: block;
+  margin-top: 40px;
+  width: calc(100% - 160px);
+  max-width: 1120px;
+  height: auto;
+}
+
+@media (max-width: 1080px) {
+  .nav ul {
+    display: none;
+  }
+  .hamburger {
+    display: flex;
+    cursor: pointer;
+  }
+  .header {
+    padding: 25px clamp(20px, 10.4vw, 80px);
+    min-height: 1024px;
+  }
+  .hero-content {
+    /* margin-top: 237px; */
+    margin: 230px 0 0 0;
+  }
+  .hero-p1 {
+    font-size: 48px;
+  }
+  .hero-span {
+    font-size: 28px;
+    left: 345px;
+    top: 40px;
+  }
+  .hero-p2 {
+    margin: 0;
+    font-size: 96px;
+    line-height: 0.85;
+    white-space: normal;
+    text-align: left;
+  }
+  .slide-hero-img1 {
+    max-width: 295px;
+    width: 100%;
+  }
+  .slide-hero-img2 {
+    max-width: 165px;
+    width: 100%;
+  }
+  .section1 {
+    margin-top: 150px;
+    margin-bottom: 100px;
+    padding-left: clamp(20px, 10.4vw, 80px);
+  }
+  .sec1-header {
+    padding-right: clamp(20px, 10.4vw, 80px);
+    margin-bottom: 50px;
+  }
+  .card {
+    width: 295px;
+    min-height: 490px;
+  }
+  .progress-bar {
+    width: calc(100% - clamp(20px, 10.4vw, 80px));
+  }
+}
+@media (max-width: 480px) {
+  .header {
+    padding: 25px 24px;
+    min-height: 928px;
+  }
+  .hero-content {
+    margin-top: 118px;
+  }
+  .hero-p1 {
+    font-size: 36px;
+  }
+  .hero-span {
+    font-size: 24px;
+    top: 30px;
+    left: 205px;
+  }
+  .hero-p2 {
+    font-size: 72px;
+    margin-top: 12px;
+  }
+  .sm-icon {
+    margin-top: 230px;
+  }
+  .hero-btn {
+    margin-top: -230px;
+  }
+
+  .slide-hero {
+    left: 24px;
+    right: 0;
+    bottom: -93px;
+    justify-content: flex-start;
+    overflow: hidden;
+  }
+
+  .slide-hero-div1 {
+    flex-shrink: 0;
+    width: 295px;
+    height: 187px;
+  }
+
+  .slide-hero-img1 {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+  }
+
+  .slide-hero-img2 {
+    flex-shrink: 0;
+    width: 295px;
+    max-width: 295px;
+    height: 187px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+  }
+  .section1 {
+    margin-top: 140px;
+    margin-bottom: 80px;
+    padding-left: 24px;
+  }
+  .sec1-header {
+    padding-right: 24px;
+    margin-bottom: 35px;
+  }
+  .sec1-header-p2 {
+    display: none; /* to figma mobile "Smotret vse" nist */
+  }
+  .card {
+    width: 280px;
+    min-height: 540px;
+  }
+  .progress-bar {
+    width: calc(100% - 24px);
+  }
+}
